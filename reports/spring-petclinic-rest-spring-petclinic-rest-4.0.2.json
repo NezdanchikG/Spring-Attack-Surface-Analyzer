@@ -1,0 +1,86 @@
+{
+  "targetJar" : "spring-petclinic-rest-spring-petclinic-rest-4.0.2.jar",
+  "appClassesCount" : 127,
+  "indexedLibClassesCount" : 37877,
+  "filterRulesCount" : 2,
+  "securityRules" : [ {
+    "configClass" : "org.springframework.samples.petclinic.security.BasicAuthenticationConfig",
+    "configMethod" : "lambda$filterChain$0",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "authenticated",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "org.springframework.samples.petclinic.security.BasicAuthenticationConfig#filterChain", "org.springframework.samples.petclinic.security.BasicAuthenticationConfig#lambda$filterChain$0" ]
+  }, {
+    "configClass" : "org.springframework.samples.petclinic.security.DisableSecurityConfig",
+    "configMethod" : "lambda$filterChain$0",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "org.springframework.samples.petclinic.security.DisableSecurityConfig#filterChain", "org.springframework.samples.petclinic.security.DisableSecurityConfig#lambda$filterChain$0" ]
+  } ],
+  "endpointsCount" : 1,
+  "endpoints" : [ {
+    "id" : "EP-001",
+    "httpMethods" : [ "ANY" ],
+    "paths" : [ "/" ],
+    "controllerClass" : "org.springframework.samples.petclinic.rest.controller.v1.RootRestControllerV1",
+    "handlerMethod" : "redirectToSwagger(Ljakarta/servlet/http/HttpServletResponse;)V",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+      "className" : "org.springframework.web.bind.annotation.RequestMapping",
+      "attributes" : {
+        "value" : [ "/" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+        "className" : "org.springframework.web.bind.annotation.Mapping",
+        "attributes" : { },
+        "metaAnnotations" : [ ]
+      }, {
+        "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+        "className" : "org.springframework.aot.hint.annotation.Reflective",
+        "attributes" : {
+          "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+        },
+        "metaAnnotations" : [ ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "org.springframework.samples.petclinic.security.BasicAuthenticationConfig",
+      "configMethod" : "lambda$filterChain$0",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "org.springframework.samples.petclinic.security.BasicAuthenticationConfig#filterChain", "org.springframework.samples.petclinic.security.BasicAuthenticationConfig#lambda$filterChain$0" ]
+    }, {
+      "configClass" : "org.springframework.samples.petclinic.security.DisableSecurityConfig",
+      "configMethod" : "lambda$filterChain$0",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "org.springframework.samples.petclinic.security.DisableSecurityConfig#filterChain", "org.springframework.samples.petclinic.security.DisableSecurityConfig#lambda$filterChain$0" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  } ]
+}

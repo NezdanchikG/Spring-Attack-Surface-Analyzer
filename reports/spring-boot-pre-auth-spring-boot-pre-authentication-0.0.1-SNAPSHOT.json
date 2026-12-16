@@ -1,0 +1,161 @@
+{
+  "targetJar" : "spring-boot-pre-auth-spring-boot-pre-authentication-0.0.1-SNAPSHOT.jar",
+  "appClassesCount" : 6,
+  "indexedLibClassesCount" : 12301,
+  "filterRulesCount" : 4,
+  "securityRules" : [ {
+    "configClass" : "com.demo.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/actuator/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.demo.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/favicon.ico" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.demo.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/v1/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.demo.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "denyAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+  } ],
+  "endpointsCount" : 2,
+  "endpoints" : [ {
+    "id" : "EP-001",
+    "httpMethods" : [ "ANY" ],
+    "paths" : [ "/v1/hello" ],
+    "controllerClass" : "com.demo.controller.Controller",
+    "handlerMethod" : "hello()Ljava/lang/String;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+      "className" : "org.springframework.web.bind.annotation.RequestMapping",
+      "attributes" : {
+        "value" : [ "/hello" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+        "className" : "org.springframework.web.bind.annotation.Mapping",
+        "attributes" : { },
+        "metaAnnotations" : [ ]
+      } ]
+    }, {
+      "descriptor" : "Lcom/demo/config/IsAdmin;",
+      "className" : "com.demo.config.IsAdmin",
+      "attributes" : { },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/security/access/prepost/PreAuthorize;",
+        "className" : "org.springframework.security.access.prepost.PreAuthorize",
+        "attributes" : {
+          "value" : "hasRole('ADMIN')"
+        },
+        "metaAnnotations" : [ ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ "@PreAuthorize(hasRole('ADMIN')) [via @IsAdmin]" ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.demo.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/v1/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.demo.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "denyAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 85,
+      "level" : "CRITICAL",
+      "factors" : [ "CUSTOM_META_ANNOTATION_USED", "FILTER_PERMIT_ALL_MATCHED", "FILTER_DENY_ALL_MATCHED", "CONFLICTING_FILTER_AND_METHOD_AUTH", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-002",
+    "httpMethods" : [ "ANY" ],
+    "paths" : [ "/v1/bye" ],
+    "controllerClass" : "com.demo.controller.Controller",
+    "handlerMethod" : "bye()Ljava/lang/String;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+      "className" : "org.springframework.web.bind.annotation.RequestMapping",
+      "attributes" : {
+        "value" : [ "/bye" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+        "className" : "org.springframework.web.bind.annotation.Mapping",
+        "attributes" : { },
+        "metaAnnotations" : [ ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.demo.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/v1/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.demo.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "denyAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.demo.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 75,
+      "level" : "CRITICAL",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "FILTER_DENY_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  } ]
+}

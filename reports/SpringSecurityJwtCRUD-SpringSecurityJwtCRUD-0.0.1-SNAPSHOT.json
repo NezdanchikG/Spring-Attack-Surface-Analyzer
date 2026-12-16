@@ -1,0 +1,479 @@
+{
+  "targetJar" : "SpringSecurityJwtCRUD-SpringSecurityJwtCRUD-0.0.1-SNAPSHOT.jar",
+  "appClassesCount" : 36,
+  "indexedLibClassesCount" : 34273,
+  "filterRulesCount" : 5,
+  "securityRules" : [ {
+    "configClass" : "com.github.treladev.security.SecurityConfig",
+    "configMethod" : "lambda$securityFilterChain$2",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/api/auth/register/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+  }, {
+    "configClass" : "com.github.treladev.security.SecurityConfig",
+    "configMethod" : "lambda$securityFilterChain$2",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/api/auth/login/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+  }, {
+    "configClass" : "com.github.treladev.security.SecurityConfig",
+    "configMethod" : "lambda$securityFilterChain$2",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/api/auth/refresh/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+  }, {
+    "configClass" : "com.github.treladev.security.SecurityConfig",
+    "configMethod" : "lambda$securityFilterChain$2",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/api/auth/logout/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+  }, {
+    "configClass" : "com.github.treladev.security.SecurityConfig",
+    "configMethod" : "lambda$securityFilterChain$2",
+    "mechanism" : "SecurityFilterChain",
+    "pathPatterns" : [ "/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "authenticated",
+    "accessExpression" : null,
+    "callDepth" : 2,
+    "viaLambda" : true,
+    "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+  } ],
+  "endpointsCount" : 7,
+  "endpoints" : [ {
+    "id" : "EP-001",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/auth/register" ],
+    "controllerClass" : "com.github.treladev.controller.AuthController",
+    "handlerMethod" : "register(Lcom/github/treladev/dto/RegisterRequestDTO;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : {
+        "value" : [ "/register" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/api/auth/register/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    }, {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 70,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-002",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/auth/login" ],
+    "controllerClass" : "com.github.treladev.controller.AuthController",
+    "handlerMethod" : "login(Lcom/github/treladev/dto/LoginRequestDTO;)V",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : {
+        "value" : [ "/login" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/api/auth/login/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    }, {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 70,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-003",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/auth/refresh" ],
+    "controllerClass" : "com.github.treladev.controller.AuthController",
+    "handlerMethod" : "refreshToken(Lcom/github/treladev/dto/RefreshTokenRequestDTO;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : {
+        "value" : [ "/refresh" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/api/auth/refresh/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    }, {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 70,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-004",
+    "httpMethods" : [ "DELETE" ],
+    "paths" : [ "/api/auth/logout" ],
+    "controllerClass" : "com.github.treladev.controller.AuthController",
+    "handlerMethod" : "logout(Lcom/github/treladev/dto/RefreshTokenRequestDTO;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/DeleteMapping;",
+      "className" : "org.springframework.web.bind.annotation.DeleteMapping",
+      "attributes" : {
+        "value" : [ "/logout" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.DELETE" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/api/auth/logout/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    }, {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 70,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-005",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/users" ],
+    "controllerClass" : "com.github.treladev.controller.UserController",
+    "handlerMethod" : "getAllUsers()Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/security/access/prepost/PreAuthorize;",
+      "className" : "org.springframework.security.access.prepost.PreAuthorize",
+      "attributes" : {
+        "value" : "hasRole('USER') or hasRole('MODERATOR') or hasRole('ADMIN')"
+      },
+      "metaAnnotations" : [ ]
+    }, {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ "@PreAuthorize(hasRole('USER') or hasRole('MODERATOR') or hasRole('ADMIN'))" ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 0,
+      "level" : "LOW",
+      "factors" : [ ]
+    }
+  }, {
+    "id" : "EP-006",
+    "httpMethods" : [ "PUT" ],
+    "paths" : [ "/api/users/{id}" ],
+    "controllerClass" : "com.github.treladev.controller.UserController",
+    "handlerMethod" : "updateUserProfile(JLcom/github/treladev/dto/UpdateUserDTO;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PutMapping;",
+      "className" : "org.springframework.web.bind.annotation.PutMapping",
+      "attributes" : {
+        "value" : [ "/{id}" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.PUT" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 30,
+      "level" : "MEDIUM",
+      "factors" : [ "NO_METHOD_AUTH", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-007",
+    "httpMethods" : [ "DELETE" ],
+    "paths" : [ "/api/users/{id}" ],
+    "controllerClass" : "com.github.treladev.controller.UserController",
+    "handlerMethod" : "deleteUserById(J)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/security/access/prepost/PreAuthorize;",
+      "className" : "org.springframework.security.access.prepost.PreAuthorize",
+      "attributes" : {
+        "value" : "hasRole('ADMIN')"
+      },
+      "metaAnnotations" : [ ]
+    }, {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/DeleteMapping;",
+      "className" : "org.springframework.web.bind.annotation.DeleteMapping",
+      "attributes" : {
+        "value" : [ "/{id}" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.DELETE" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        }, {
+          "descriptor" : "Lorg/springframework/aot/hint/annotation/Reflective;",
+          "className" : "org.springframework.aot.hint.annotation.Reflective",
+          "attributes" : {
+            "value" : [ "org.springframework.web.bind.annotation.ControllerMappingReflectiveProcessor" ]
+          },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ "@PreAuthorize(hasRole('ADMIN'))" ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.github.treladev.security.SecurityConfig",
+      "configMethod" : "lambda$securityFilterChain$2",
+      "mechanism" : "SecurityFilterChain",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 2,
+      "viaLambda" : true,
+      "callChain" : [ "com.github.treladev.security.SecurityConfig#securityFilterChain", "com.github.treladev.security.SecurityConfig#lambda$securityFilterChain$2" ]
+    } ],
+    "risk" : {
+      "score" : 0,
+      "level" : "LOW",
+      "factors" : [ ]
+    }
+  } ]
+}

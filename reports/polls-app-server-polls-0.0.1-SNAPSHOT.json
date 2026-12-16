@@ -1,0 +1,708 @@
+{
+  "targetJar" : "polls-app-server-polls-0.0.1-SNAPSHOT.jar",
+  "appClassesCount" : 47,
+  "indexedLibClassesCount" : 25869,
+  "filterRulesCount" : 5,
+  "securityRules" : [ {
+    "configClass" : "com.example.polls.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/", "/favicon.ico", "/**/*.png", "/**/*.gif", "/**/*.svg", "/**/*.jpg", "/**/*.html", "/**/*.css", "/**/*.js" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.example.polls.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/api/auth/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.example.polls.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/api/user/checkUsernameAvailability", "/api/user/checkEmailAvailability" ],
+    "httpMethod" : null,
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.example.polls.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/api/polls/**", "/api/users/**" ],
+    "httpMethod" : "GET",
+    "accessDirective" : "permitAll",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+  }, {
+    "configClass" : "com.example.polls.config.SecurityConfig",
+    "configMethod" : "configure",
+    "mechanism" : "WebSecurityConfigurerAdapter",
+    "pathPatterns" : [ "/**" ],
+    "httpMethod" : null,
+    "accessDirective" : "authenticated",
+    "accessExpression" : null,
+    "callDepth" : 1,
+    "viaLambda" : false,
+    "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+  } ],
+  "endpointsCount" : 12,
+  "endpoints" : [ {
+    "id" : "EP-001",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/auth/signin" ],
+    "controllerClass" : "com.example.polls.controller.AuthController",
+    "handlerMethod" : "authenticateUser(Lcom/example/polls/payload/LoginRequest;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : {
+        "value" : [ "/signin" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/auth/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 70,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-002",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/auth/signup" ],
+    "controllerClass" : "com.example.polls.controller.AuthController",
+    "handlerMethod" : "registerUser(Lcom/example/polls/payload/SignUpRequest;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : {
+        "value" : [ "/signup" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/auth/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 70,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS", "SENSITIVE_HTTP_METHOD_EXPOSURE" ]
+    }
+  }, {
+    "id" : "EP-003",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/polls" ],
+    "controllerClass" : "com.example.polls.controller.PollController",
+    "handlerMethod" : "getPolls(Lcom/example/polls/security/UserPrincipal;II)Lcom/example/polls/payload/PagedResponse;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : { },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/polls/**", "/api/users/**" ],
+      "httpMethod" : "GET",
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-004",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/polls" ],
+    "controllerClass" : "com.example.polls.controller.PollController",
+    "handlerMethod" : "createPoll(Lcom/example/polls/payload/PollRequest;)Lorg/springframework/http/ResponseEntity;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : { },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    }, {
+      "descriptor" : "Lorg/springframework/security/access/prepost/PreAuthorize;",
+      "className" : "org.springframework.security.access.prepost.PreAuthorize",
+      "attributes" : {
+        "value" : "hasRole('USER')"
+      },
+      "metaAnnotations" : [ ]
+    } ],
+    "effectiveMethodAuth" : [ "@PreAuthorize(hasRole('USER'))" ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 0,
+      "level" : "LOW",
+      "factors" : [ ]
+    }
+  }, {
+    "id" : "EP-005",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/polls/{pollId}" ],
+    "controllerClass" : "com.example.polls.controller.PollController",
+    "handlerMethod" : "getPollById(Lcom/example/polls/security/UserPrincipal;Ljava/lang/Long;)Lcom/example/polls/payload/PollResponse;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/{pollId}" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/polls/**", "/api/users/**" ],
+      "httpMethod" : "GET",
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-006",
+    "httpMethods" : [ "POST" ],
+    "paths" : [ "/api/polls/{pollId}/votes" ],
+    "controllerClass" : "com.example.polls.controller.PollController",
+    "handlerMethod" : "castVote(Lcom/example/polls/security/UserPrincipal;Ljava/lang/Long;Lcom/example/polls/payload/VoteRequest;)Lcom/example/polls/payload/PollResponse;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/PostMapping;",
+      "className" : "org.springframework.web.bind.annotation.PostMapping",
+      "attributes" : {
+        "value" : [ "/{pollId}/votes" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.POST" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    }, {
+      "descriptor" : "Lorg/springframework/security/access/prepost/PreAuthorize;",
+      "className" : "org.springframework.security.access.prepost.PreAuthorize",
+      "attributes" : {
+        "value" : "hasRole('USER')"
+      },
+      "metaAnnotations" : [ ]
+    } ],
+    "effectiveMethodAuth" : [ "@PreAuthorize(hasRole('USER'))" ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 0,
+      "level" : "LOW",
+      "factors" : [ ]
+    }
+  }, {
+    "id" : "EP-007",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/user/me" ],
+    "controllerClass" : "com.example.polls.controller.UserController",
+    "handlerMethod" : "getCurrentUser(Lcom/example/polls/security/UserPrincipal;)Lcom/example/polls/payload/UserSummary;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/user/me" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    }, {
+      "descriptor" : "Lorg/springframework/security/access/prepost/PreAuthorize;",
+      "className" : "org.springframework.security.access.prepost.PreAuthorize",
+      "attributes" : {
+        "value" : "hasRole('USER')"
+      },
+      "metaAnnotations" : [ ]
+    } ],
+    "effectiveMethodAuth" : [ "@PreAuthorize(hasRole('USER'))" ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 0,
+      "level" : "LOW",
+      "factors" : [ ]
+    }
+  }, {
+    "id" : "EP-008",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/user/checkUsernameAvailability" ],
+    "controllerClass" : "com.example.polls.controller.UserController",
+    "handlerMethod" : "checkUsernameAvailability(Ljava/lang/String;)Lcom/example/polls/payload/UserIdentityAvailability;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/user/checkUsernameAvailability" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/user/checkUsernameAvailability", "/api/user/checkEmailAvailability" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-009",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/user/checkEmailAvailability" ],
+    "controllerClass" : "com.example.polls.controller.UserController",
+    "handlerMethod" : "checkEmailAvailability(Ljava/lang/String;)Lcom/example/polls/payload/UserIdentityAvailability;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/user/checkEmailAvailability" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/user/checkUsernameAvailability", "/api/user/checkEmailAvailability" ],
+      "httpMethod" : null,
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-010",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/users/{username}" ],
+    "controllerClass" : "com.example.polls.controller.UserController",
+    "handlerMethod" : "getUserProfile(Ljava/lang/String;)Lcom/example/polls/payload/UserProfile;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/users/{username}" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/polls/**", "/api/users/**" ],
+      "httpMethod" : "GET",
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-011",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/users/{username}/polls" ],
+    "controllerClass" : "com.example.polls.controller.UserController",
+    "handlerMethod" : "getPollsCreatedBy(Ljava/lang/String;Lcom/example/polls/security/UserPrincipal;II)Lcom/example/polls/payload/PagedResponse;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/users/{username}/polls" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/polls/**", "/api/users/**" ],
+      "httpMethod" : "GET",
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  }, {
+    "id" : "EP-012",
+    "httpMethods" : [ "GET" ],
+    "paths" : [ "/api/users/{username}/votes" ],
+    "controllerClass" : "com.example.polls.controller.UserController",
+    "handlerMethod" : "getPollsVotedBy(Ljava/lang/String;Lcom/example/polls/security/UserPrincipal;II)Lcom/example/polls/payload/PagedResponse;",
+    "methodAnnotations" : [ {
+      "descriptor" : "Lorg/springframework/web/bind/annotation/GetMapping;",
+      "className" : "org.springframework.web.bind.annotation.GetMapping",
+      "attributes" : {
+        "value" : [ "/users/{username}/votes" ]
+      },
+      "metaAnnotations" : [ {
+        "descriptor" : "Lorg/springframework/web/bind/annotation/RequestMapping;",
+        "className" : "org.springframework.web.bind.annotation.RequestMapping",
+        "attributes" : {
+          "method" : [ "org.springframework.web.bind.annotation.RequestMethod.GET" ]
+        },
+        "metaAnnotations" : [ {
+          "descriptor" : "Lorg/springframework/web/bind/annotation/Mapping;",
+          "className" : "org.springframework.web.bind.annotation.Mapping",
+          "attributes" : { },
+          "metaAnnotations" : [ ]
+        } ]
+      } ]
+    } ],
+    "effectiveMethodAuth" : [ ],
+    "matchedFilterRules" : [ {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/api/polls/**", "/api/users/**" ],
+      "httpMethod" : "GET",
+      "accessDirective" : "permitAll",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    }, {
+      "configClass" : "com.example.polls.config.SecurityConfig",
+      "configMethod" : "configure",
+      "mechanism" : "WebSecurityConfigurerAdapter",
+      "pathPatterns" : [ "/**" ],
+      "httpMethod" : null,
+      "accessDirective" : "authenticated",
+      "accessExpression" : null,
+      "callDepth" : 1,
+      "viaLambda" : false,
+      "callChain" : [ "com.example.polls.config.SecurityConfig#configure" ]
+    } ],
+    "risk" : {
+      "score" : 60,
+      "level" : "HIGH",
+      "factors" : [ "NO_METHOD_AUTH", "FILTER_PERMIT_ALL_MATCHED", "MIXED_PERMISSIVE_AND_RESTRICTIVE_FILTERS" ]
+    }
+  } ]
+}
